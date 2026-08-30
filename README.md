@@ -35,3 +35,8 @@ Open `index.html` in any browser. An internet connection is needed to load the G
 - Inline `<span>` styling for typography color accents
 - Image sizing within card containers
 - Google Fonts integration via `<link>` tag
+---
+
+<div align="center">
+  <p><em>Designed and developed with ❤️ by <a href="https://github.com/SAPTARSHI-coder">Saptarshi Sadhu</a></em></p>
+</div>
