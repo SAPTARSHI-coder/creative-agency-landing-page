@@ -1,42 +1,50 @@
-# Creative Agency — Landing Page
+# Creative Studio Landing Page
 
-A minimal landing page for a fictional creative design agency, built with pure HTML and CSS. The layout features a two-column card design with a branded heading and Google Fonts integration.
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-Modern_Layout-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![Responsive](https://img.shields.io/badge/Design-Responsive-brightgreen?style=for-the-badge)](https://developer.mozilla.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
-## Overview
+A clean, minimalist landing page template for a creative digital agency or design studio, crafted using semantic HTML5 and responsive modern CSS.
 
-The page includes a logo, a hero heading with an inline color-accented word ("Creative"), two side-by-side service cards (Beauty and Construction), and a footer tagline. Layout is handled with CSS Flexbox and absolute positioning.
-
-## Tech Stack
-
-| Technology | Role |
-|---|---|
-| HTML5 | Page structure |
-| CSS3 | Layout and typography |
-| Google Fonts (Poppins) | Heading and body typography |
-
-## Project Structure
-
-```
-creative-agency-landing/
-├── index.html       — Main page
-├── solution.html    — Reference implementation
-├── style.css        — Layout and custom styles
-├── solution.css     — Reference styles
-└── assets/images/   — Logo, Beautiful.jpg, Construction.jpg
-```
-
-## Getting Started
-
-Open `index.html` in any browser. An internet connection is needed to load the Google Font.
-
-## Key Concepts
-
-- Two-column card layout using **CSS Flexbox**
-- Inline `<span>` styling for typography color accents
-- Image sizing within card containers
-- Google Fonts integration via `<link>` tag
 ---
 
-<div align="center">
-  <p><em>Designed and developed with ❤️ by <a href="https://github.com/SAPTARSHI-coder">Saptarshi Sadhu</a></em></p>
-</div>
+## ✨ Key Highlights
+
+- **Hero Header & Typography**: Impactful typographic balance with curated font hierarchy and clear call-to-action (CTA).
+- **Two-Column Services Grid**: Clean responsive layout showcasing creative services, brand strategy, and product design.
+- **Modular Asset Organization**: Clean separation of stylesheets (`style.css`), assets, and semantic markup (`index.html`).
+- **Responsive Viewport Scaling**: Fluid media queries that gracefully adapt across mobile phones, tablets, and widescreen displays.
+
+---
+
+## 🚀 Getting Started
+
+Clone the repository and preview directly:
+
+```bash
+git clone https://github.com/SAPTARSHI-coder/creative-agency-landing-page.git
+cd creative-agency-landing-page
+
+# Launch locally
+start index.html
+```
+
+---
+
+## 📁 File Structure
+
+```
+├── index.html            # Semantic HTML5 agency page structure
+├── style.css             # Custom typography, layout, and media queries
+├── assets/               # Visual assets and background graphics
+└── project_overview.md   # Component architecture documentation
+```
+
+---
+
+## 👨‍💻 Author
+
+**Saptarshi Sadhu**  
+- Website: [saptarshisadhu.co.in](https://saptarshisadhu.co.in/)  
+- GitHub: [@SAPTARSHI-coder](https://github.com/SAPTARSHI-coder)
